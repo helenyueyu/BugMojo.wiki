@@ -12,7 +12,7 @@
 | `updated_at` | datetime | not null | 
 
 
-### questions 
+### `questions`
 
 | column name   | data type     | details |
 | ------------- |:-------------:| -----:|
@@ -24,7 +24,7 @@
 | `updated_at` | datetime | not null | 
 
 
-### answers
+### `answers`
 
 | column name   | data type     | details |
 | ------------- |:-------------:| -----:|
