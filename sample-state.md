@@ -2,68 +2,78 @@
 {
     entities: {
         users: {
-            373: {
-                id: 373, 
-                username: 'frank_the_tank', 
-                questionIds: []
+            1: {
+                id: 1, 
+                username: 'Frankie'
             }, 
-            599: {
-                id: 599, 
-                username: 'phil_nye_the_science_guy', 
-                questionIds: [1]
+            2: {
+                id: 2, 
+                username: 'Phil'
             }, 
-            44: {
-                id: 44, 
-                username: 'e_n_l_e_son', 
-                questionIds: [2, 3]
+            3: {
+                id: 3, 
+                username: 'Ian'
             }, 
-            521: {
-                id: 521, 
-                username: 'elliot_the_wise', 
-                questionIds: [4]
+            4: {
+                id: 4, 
+                username: 'Elliot'
             }
         }, 
         questions: {
             1: {
                 id: 1, 
-                title: 'Is it normal to feel sore in my calves when I run?',
-                body: 'It has been happening pretty recently over the past week or so.', 
-                authorId: 599  
+                title: 'Q1',
+                body: 'Q1Body', 
+                authorId: 1, 
+                numVotes: 2, 
+                hasUserVoted: 0 
             }, 
             2: {
                 id: 2, 
-                title: 'I need help understanding what the this key word means.', 
-                body: "The 'this' keyword is so confusing? Does this have something to do with closures?", 
-                authorId: 44
+                title: 'Q2', 
+                body: 'Q2Body', 
+                authorId: 1, 
+                numVotes: 0, 
+                hasUserVoted: 0 
             }, 
             3: {
                 id: 3, 
-                title: 'How do I stop node modules from being git committed?', 
-                body: "I need help uderstanding how people don't commit their node modules on github? Something about a .gitignore file?", 
-                authorId: 44 
+                title: 'Q3', 
+                body: 'Q3Body, 
+                authorId: 1, 
+                numVotes: 1, 
+                hasUserVoted: 0
             }, 
             4: {
                 id: 4, 
-                title: 'Does anyone know a great sushi place nearby?', 
-                body: 'Need recommendations, help!', 
-                authorId: 521
+                title: 'Q4', 
+                body: 'Q4Body', 
+                authorId: 1, 
+                numVotes: 1, 
+                hasUserVoted: 0
             }
         }, 
         answers: {
             1: {
                 id: 1, 
-                body: 'It is normal Phil! Just keep running, and it will be fine.', 
-                authorId: 44
+                body: 'A1', 
+                authorId: 1, 
+                numVotes: 0, 
+                hasUserVoted: 0
             }, 
             2: {
                 id: 2, 
-                body: 'This is refering to the context of the argument.', 
-                authorId: 521
+                body: 'A2', 
+                authorId: 1, 
+                numVotes: 0, 
+                hasUserVoted: 0 
             }, 
             3: {
                 id: 3, 
-                body: 'I know some good sushi restaurants! Hit me up', 
-                authorId: 44
+                body: 'A3', 
+                authorId: 1, 
+                numVotes: 0, 
+                hasUserVoted: 0 
             }
         }
     }, 
@@ -75,6 +85,6 @@
         questionForm: ['Question title cannot be blank', ], 
         answerForm: ['Answer body cannot be blank']
     }, 
-    session: { currentUserId: 373}
+    session: { currentUserId: 1 }
 }
 ```
