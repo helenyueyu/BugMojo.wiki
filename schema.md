@@ -59,10 +59,9 @@ Note: `username` is optional for signup. However, if the user leaves the input b
 * index on `question_id`
 * index on `answer_id` 
 * the `author_id` is a foreign key referencing the `users` table 
-  * if a user has not voted yet, we want to allow them to either upvote or downvote 
-  * if the user upvotes once, we only allow them to downvote  
-  * if the user downvotes once, we only allow them to upvote 
 * the `question_id` is a foreign key referencing the `questions` 
 * XOR: either `question_id` must be filled in and `answer_id` must be null, or vice versa 
+* `[author_id, question_id]` is unique (one source of truth for votes)
+* `[author_id, answer_id]` is unique (one source of truth for votes) 
   
 
