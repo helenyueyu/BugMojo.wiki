@@ -33,3 +33,8 @@ Note: The bullet points marked **bonus** will only be implemented after all the 
 * **bonus**: **polymorphic upvotes** (upvotes for questions, answers, comments) 
 
 ### 7. Production README (07/12/2019 - 0.5 days)  
+
+In case you have time after implementing everything above: 
+
+* `user` profile page 
+* sort questions by different dimensions (e.g. `recent` (by date), `upvotes` (by month, by year?), etc.)
