@@ -13,13 +13,15 @@ Note: The bullet points marked **bonus** will only be implemented after all the 
 
 ### 3. Ask Questions (07/06/2019 - 2 days) 
 * logged-in users can post questions 
-* logged-in users can edit questions 
+* logged-in users can edit questions
+* logged-in users can delete questions  
 * all users can view questions 
 * **bonus**: questions have a `category tag` on question creation/edit, which can be used in search 
 
 ### 4. Answer Questions (07/07/2019 - 1 day) 
 * logged-in users can answer a question 
-* logged-in users can edit a question 
+* logged-in users can edit a question
+* logged-in users can delete an answer 
 * all users can view the answers associated with a particular question 
 * **bonus**: add code snippets 
 
