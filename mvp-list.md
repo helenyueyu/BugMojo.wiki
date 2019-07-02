@@ -1,3 +1,5 @@
+# MVP List 
+
 Bug Mojo, a Stack Overflow clone, is an application that allows users to post questions and post solutions to questions. 
 
 Note: The bullet points marked **bonus** will only be implemented after all the main features have been completed, and there is still time left. If there is time left, the **bonus** features will be implemented in the order they are listed. 
