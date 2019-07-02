@@ -35,7 +35,7 @@ Note: The bullet points marked **bonus** will only be implemented after all the 
 ### 7. Production README (07/12/2019 - 0.5 days)  
 
 <hr/>
-<hr/>
+
 **Bonus** implementation: 
 
 * `user` profile page 
