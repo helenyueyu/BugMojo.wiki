@@ -22,12 +22,12 @@ Note: `username` is optional for signup. However, if the user leaves the input b
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
 | `body` | string | not null |
-| `user_id` | integer | not null, indexed, foreign key | 
+| `author_id` | integer | not null, indexed, foreign key | 
 | `created_at` | datetime | not null | 
 | `updated_at` | datetime | not null | 
 
-* index on `user_id` 
-* `user_id` is a foreign key referencing the `users` table 
+* index on `author_id` 
+* `author_id` is a foreign key referencing the `users` table 
 
 ## `answers`
 
@@ -35,14 +35,14 @@ Note: `username` is optional for signup. However, if the user leaves the input b
 | ------------- |:-------------:| -----:|
 | `id` | integer | not null, primary key |
 | `body` | string | not null |
-| `user_id` | integer | not null, indexed, foreign_key | 
+| `author_id` | integer | not null, indexed, foreign_key | 
 | `question_id` | integer | not null, indexed, foreign_key | 
 | `created_at` | datetime | not null | 
 | `updated_at` | datetime | not null | 
 
-* index on `user_id` 
+* index on `author_id` 
 * index on `question_id` 
-* `user_id` is a foreign key referencing the `users` table 
+* `author_id` is a foreign key referencing the `users` table 
 * `question_id` is a foreign key referencing the `questions` table 
 
 ## `votes` 
@@ -50,15 +50,15 @@ Note: `username` is optional for signup. However, if the user leaves the input b
 | column name   | data type     | details |
 | ------------- |:-------------:| -----:|
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign_key | 
+| `author_id` | integer | not null, indexed, foreign_key | 
 | `question_id` | integer | not null (if `answer_id` is null), indexed, foreign_key |
 | `answer_id` | integer | not null (if `question_id` is null), indexed, foreign_key | 
 | `vote_type` | integer | not null, either 1 (upvote) or -1 (downvote) | 
 
-* index on `user_id` 
+* index on `author_id` 
 * index on `question_id`
 * index on `answer_id` 
-* the `user_id` is a foreign key referencing the `users` table 
+* the `author_id` is a foreign key referencing the `users` table 
   * if a user has not voted yet, we want to allow them to either upvote or downvote 
   * if the user upvotes once, we only allow them to downvote  
   * if the user downvotes once, we only allow them to upvote 
