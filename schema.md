@@ -1,4 +1,7 @@
 ## `users`
+
+Note: Might have to use active record for storing user profile images. Can maybe give people a selection of default generated images? 
+
 Note: `username` is optional for signup. However, if the user leaves the input blank, we will assign that user a username. (Most likely will be something like `user323419`, where the number `323419` will be the row that user occupies in our database. 
 
 | column name   | data type     | details |
