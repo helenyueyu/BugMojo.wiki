@@ -25,7 +25,7 @@ The following routes, defined in `App`, will render the main component between t
     * `Badges` (probably will not implement) 
 * `/questions`
   * `Questions` (this component will render a list of questions, with each component rendering a `QuestionItem`)
-* `/questions/id` 
+* `/questions/:questionId` 
   * `QuestionItem` (this component will render a single question). This component will render:  
     * `Upvote` (component that displays number of upvotes for the question)
     * `CodeSnippet` (component that displays a code snippet for a question) 
