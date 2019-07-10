@@ -2,7 +2,7 @@ Welcome to the Bug Mojo wiki!
 
 # Bug Mojo Design Documents 
 
-Todo: Put the link to [BugMojo Live](https://bug-mojo.herokuapp.com/#/) here. 
+Link to live [BugMojo Live](https://bug-mojo.herokuapp.com/#/).
 
 * [MVP List](https://github.com/tokyosuite/BugMojo/wiki/MVP-List) <br/>
 * [Schema](https://github.com/tokyosuite/BugMojo/wiki/schema) <br/>
