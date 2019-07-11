@@ -37,7 +37,7 @@ Note: `username` is optional for signup. However, if the user leaves the input b
 | column name   | data type     | details |
 | ------------- |:-------------:| -----:|
 | `id` | integer | not null, primary key |
-| `body` | string | not null |
+| `body` | text | not null |
 | `author_id` | integer | not null, indexed, foreign_key | 
 | `question_id` | integer | not null, indexed, foreign_key | 
 | `created_at` | datetime | not null | 
